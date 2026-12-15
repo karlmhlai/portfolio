@@ -19,6 +19,16 @@
 - 132kV and 11kV Switching
   ![NXPLUS](/assets/img/NXPLUS.jpg)
 
+### Papers
+**ICEE2025 in Wuhan, China**
+- [Incident and Lesson Learnt from Transformer Protection](https://github.com/karlmhlai/portfolio/blob/5465f7f8d834450e787b2f6509d5bbc8aeb422df/assets/doc/Full%20Paper%20-%20Incidents%20and%20Lesson%20Learnt%20from%20Transformer%20Protection_Cover%20Page.pdf)
+- [State-of-the-art of Inertia Extraction Techniques with Wind Generators and a Model Predictive Approach](https://github.com/karlmhlai/portfolio/blob/5465f7f8d834450e787b2f6509d5bbc8aeb422df/assets/doc/Full%20Paper%20-%20State%20of%20the%20Art%20Inertia%20Extraction%20Techniques%20and%20an%20MPC%20Approach.pdf)
+
+**ICEE2026 in Seoul, Korea**
+- [Potentials and Limitations on Different Busbar Protections in Industrial Applications] (https://github.com/karlmhlai/portfolio/blob/5465f7f8d834450e787b2f6509d5bbc8aeb422df/assets/doc/Full%20Paper%20-%20Potentials%20and%20Limitations%20on%20Different%20Busbar%20Protection%20in%20Industrial%20Applications.pdf)
+- [Comparative Analysis on Inertia Estimation Algorithms (IEAs) in Providing Proper Frequency Response] (https://github.com/karlmhlai/portfolio/blob/5465f7f8d834450e787b2f6509d5bbc8aeb422df/assets/doc/Full%20Paper%20-%20Comparative%20Analysis%20on%20IEA%20in%20Providing%20Proper%20Frequency%20Response_2026.pdf)
+
+### Previous Work Experience
 **Assistant Engineer** @ TD/P&R/Commissioning & Outage Planning, CLP Power Hong Kong Ltd
 - Commissioning Test on Switchgear and Protection System (CT tests, Primary Injection, Through Fault Stability Test, Functional Test)
 - [MMC-HVDC Design & Stability Analysis](https://github.com/karlmhlai/portfolio/blob/988cfe5618d2f2d11a9f7eb07ff62120706b7970/assets/doc/hvdc.pdf)
