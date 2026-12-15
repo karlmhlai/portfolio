@@ -25,8 +25,8 @@
 - [State-of-the-art of Inertia Extraction Techniques with Wind Generators and a Model Predictive Approach](https://github.com/karlmhlai/portfolio/blob/5465f7f8d834450e787b2f6509d5bbc8aeb422df/assets/doc/Full%20Paper%20-%20State%20of%20the%20Art%20Inertia%20Extraction%20Techniques%20and%20an%20MPC%20Approach.pdf)
 
 **ICEE2026 in Seoul, Korea**
-- [Potentials and Limitations on Different Busbar Protections in Industrial Applications] (https://github.com/karlmhlai/portfolio/blob/5465f7f8d834450e787b2f6509d5bbc8aeb422df/assets/doc/Full%20Paper%20-%20Potentials%20and%20Limitations%20on%20Different%20Busbar%20Protection%20in%20Industrial%20Applications.pdf)
-- [Comparative Analysis on Inertia Estimation Algorithms (IEAs) in Providing Proper Frequency Response] (https://github.com/karlmhlai/portfolio/blob/5465f7f8d834450e787b2f6509d5bbc8aeb422df/assets/doc/Full%20Paper%20-%20Comparative%20Analysis%20on%20IEA%20in%20Providing%20Proper%20Frequency%20Response_2026.pdf)
+- [Potentials and Limitations on Different Busbar Protections in Industrial Applications](https://github.com/karlmhlai/portfolio/blob/5465f7f8d834450e787b2f6509d5bbc8aeb422df/assets/doc/Full%20Paper%20-%20Potentials%20and%20Limitations%20on%20Different%20Busbar%20Protection%20in%20Industrial%20Applications.pdf)
+- [Comparative Analysis on Inertia Estimation Algorithms (IEAs) in Providing Proper Frequency Response](https://github.com/karlmhlai/portfolio/blob/5465f7f8d834450e787b2f6509d5bbc8aeb422df/assets/doc/Full%20Paper%20-%20Comparative%20Analysis%20on%20IEA%20in%20Providing%20Proper%20Frequency%20Response_2026.pdf)
 
 ### Previous Work Experience
 **Assistant Engineer** @ TD/P&R/Commissioning & Outage Planning, CLP Power Hong Kong Ltd
